@@ -1,0 +1,78 @@
+.exit-container {
+  padding: 20px;
+  max-width: 700px;
+  margin: 20px auto;
+}
+
+.exit-card {
+  background: white;
+  border-radius: 10px;
+  box-shadow: 0 5px 20px rgba(0, 0, 0, 0.1);
+  padding: 30px;
+}
+
+.exit-form {
+  display: flex;
+  flex-direction: column;
+  gap: 20px;
+}
+
+.dropdown-vehicles {
+  background: #f9f9f9;
+  border: 1px solid #ddd;
+  border-radius: 5px;
+  max-height: 200px;
+  overflow-y: auto;
+  margin-top: -15px;
+}
+
+.vehicle-option {
+  width: 100%;
+  padding: 12px;
+  text-align: left;
+  border: none;
+  background: white;
+  cursor: pointer;
+  border-bottom: 1px solid #eee;
+  transition: background-color 0.2s;
+}
+
+.vehicle-option:hover {
+  background-color: #f0f0f0;
+}
+
+.info-section,
+.summary-section {
+  background: #f9f9f9;
+  padding: 15px;
+  border-radius: 5px;
+  margin-top: 10px;
+}
+
+.info-row,
+.summary-item {
+  display: flex;
+  justify-content: space-between;
+  padding: 10px 0;
+  border-bottom: 1px solid #eee;
+}
+
+.info-row:last-child,
+.summary-item:last-child {
+  border-bottom: none;
+}
+
+.label {
+  font-weight: 600;
+  color: #555;
+}
+
+.value {
+  color: #333;
+}
+
+.value.highlight {
+  color: #667eea;
+  font-weight: 600;
+  font-size: 18px;
+}
